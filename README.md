@@ -6,11 +6,11 @@
 
 > A decentralized, modular infrastructure for scientific expression, provenance, and ownership
 
-## 🌟 Overview
+## Overview
 
 The Heterodox Protocol (HDX) is a decentralized infrastructure designed to support individual creators, curators, and labs in tracking scientific outputs, provenance, licensing, and reputation. It enables granular tracking of both objects (files, data, content) and activities (actions taken on or between those objects).
 
-### 🎯 Core Principles
+### Core Principles
 
 1. **Individual-first**: Support both open-ended and commercially oriented scientific work
 2. **Granular tracking**: Capture detailed provenance of scientific objects and activities
@@ -18,11 +18,11 @@ The Heterodox Protocol (HDX) is a decentralized infrastructure designed to suppo
 4. **Verifiable**: Cryptographic proof of ownership and provenance
 5. **Modular**: Flexible architecture supporting various scientific workflows
 
-## 🏗️ Architecture
+## Architecture
 
 ### Core Smart Contracts
 
-- **`ObjectRegistry.sol`** - Registration and management of scientific objects
+- **`ObjectRegistry.sol`** - Registration and management of scientific objects with full provenance tracking
 - **`ActivityLog.sol`** - Logging of all scientific activities and actions
 - **`LabRegistry.sol`** - Management of individual labs and their metadata
 - **`ProvenanceGraph.sol`** - Graph-based tracking of object and activity relationships
@@ -88,7 +88,7 @@ struct Lab {
 }
 ```
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -129,14 +129,11 @@ npx hardhat run scripts/deployObjectRegistry.ts --network localhost
 npx hardhat run scripts/deployObjectRegistry.ts --network sepolia
 ```
 
-## 📚 Documentation
+## Documentation
 
 - [Protocol Whitepaper](./docs/protocol-whitepaper.md) - Original protocol whitepaper
-- [Implementation Guide](./docs/implementation-guide.md) - Technical integration guide with code examples
-- [Smart Contract API](./docs/contracts.md) - Detailed API reference
-- [Deployment Guide](./docs/deployment.md) - Network deployment instructions
 
-## 🔧 Configuration
+## Configuration
 
 ### Environment Variables
 
@@ -156,7 +153,7 @@ The protocol supports multiple networks:
 - **Test Networks**: `sepolia`, `goerli`
 - **Mainnet**: `ethereum`
 
-## 🧪 Testing
+## Testing
 
 ```bash
 # Run all tests
@@ -169,30 +166,30 @@ npx hardhat test test/ObjectRegistry.ts
 npx hardhat coverage
 ```
 
-## 📦 Deployment
+## Deployment
 
 ### Local Development
 
 ```bash
 # Deploy all contracts locally
-npx hardhat run scripts/deployAll.ts --network localhost
+npx hardhat run scripts/deployObjectRegistry.ts --network localhost
 ```
 
 ### Test Networks
 
 ```bash
 # Deploy to Sepolia testnet
-npx hardhat run scripts/deployAll.ts --network sepolia
+npx hardhat run scripts/deployObjectRegistry.ts --network sepolia
 ```
 
 ### Mainnet
 
 ```bash
 # Deploy to Ethereum mainnet
-npx hardhat run scripts/deployAll.ts --network mainnet
+npx hardhat run scripts/deployObjectRegistry.ts --network mainnet
 ```
 
-## 🤝 Contributing
+## Contributing
 
 We welcome contributions! Please see our [Contributing Guide](./CONTRIBUTING.md) for details.
 
@@ -211,49 +208,38 @@ We welcome contributions! Please see our [Contributing Guide](./CONTRIBUTING.md)
 - Include comprehensive documentation
 - Write tests for all new features
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🏛️ Governance
+## Protocol Architecture
 
-The HDX Protocol is governed by the community. See [GOVERNANCE.md](./GOVERNANCE.md) for details on:
+The HDX Protocol consists of four core smart contracts:
 
-- Decision-making process
-- Proposal submission
-- Voting mechanisms
-- Community roles
+- **ObjectRegistry.sol** - Registration and management of scientific objects with full provenance tracking
+- **ActivityLog.sol** - Logging of all scientific activities and actions
+- **LabRegistry.sol** - Management of individual labs and their metadata
+- **ProvenanceGraph.sol** - Graph-based tracking of object and activity relationships
 
-## 🔗 Links
+See the [Protocol Whitepaper](./docs/protocol-whitepaper.md) for complete technical details.
 
-- [Website](https://hdxprotocol.org)
-- [Documentation](https://docs.hdxprotocol.org)
-- [Discord](https://discord.gg/hdxprotocol)
-- [Twitter](https://twitter.com/hdxprotocol)
-- [Blog](https://blog.hdxprotocol.org)
-
-## 🙏 Acknowledgments
-
-- Ethereum Foundation for the blockchain infrastructure
-- OpenZeppelin for secure smart contract libraries
-- The scientific community for inspiration and feedback
-
-## 📊 Project Status
+## Project Status
 
 - [x] Core smart contracts implemented
-- [x] Basic testing framework
-- [x] Documentation structure
+- [x] Comprehensive testing framework
+- [x] Complete protocol specification
+- [x] Provenance tracking system
+- [x] Lab management and collaboration
 - [ ] Frontend application
 - [ ] Mobile SDK
 - [ ] API gateway
-- [ ] Governance implementation
 - [ ] Mainnet deployment
 
-## 🐛 Bug Reports
+## Bug Reports
 
 Please use the [GitHub Issues](https://github.com/your-username/hdx-protocol/issues) page to report bugs or request features.
 
-## 💡 Ideas & Discussions
+## Ideas & Discussions
 
 Join our [Discussions](https://github.com/your-username/hdx-protocol/discussions) to share ideas and participate in the community.
 
