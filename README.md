@@ -1,4 +1,4 @@
-# HDX Protocol - Heterodox Protocol
+# Heterodox Labs Protocol
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Solidity](https://img.shields.io/badge/Solidity-0.8.28-blue.svg)](https://soliditylang.org/)
