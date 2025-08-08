@@ -1,0 +1,15 @@
+This is a sample scientific data file for the Heterodox Protocol.
+
+Experiment: Sample Data Collection
+Date: 2024-01-15
+Lab: HDX-Protocol Test Lab
+Description: This is a test file to demonstrate the upload and registration process.
+
+Data points:
+- Temperature: 25.5°C
+- Pressure: 1013.25 hPa
+- Humidity: 45.2%
+- pH: 7.2
+
+This file represents the kind of scientific data that would be uploaded,
+registered, and tracked through the Heterodox Protocol infrastructure.

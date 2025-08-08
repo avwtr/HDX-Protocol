@@ -1,0 +1,42 @@
+{
+  "name": "hdx-protocol",
+  "version": "1.0.0",
+  "description": "Heterodox Protocol - Decentralized infrastructure for scientific activity tracking",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy": "hardhat run scripts/deployObjectRegistry.ts --network localhost",
+    "deploy:activity": "hardhat run scripts/deployActivityLog.ts --network localhost",
+    "upload": "hardhat run scripts/uploadAndRegisterObject.ts --network localhost",
+    "view": "hardhat run scripts/view-object.ts --network localhost",
+    "workflow": "hardhat run scripts/testWorkflow.ts --network localhost",
+    "explore": "hardhat run scripts/viewContract.ts --network localhost",
+    "web": "node server.js",
+    "dev": "concurrently \"npm run node\" \"npm run web\""
+  },
+  "keywords": [
+    "ethereum",
+    "hardhat",
+    "solidity",
+    "science",
+    "provenance",
+    "ipfs"
+  ],
+  "author": "Alexander Vawter, Zachary Lubick",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@types/node": "^20.0.0",
+    "hardhat": "^2.19.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "ethers": "^6.8.0",
+    "dotenv": "^16.3.0",
+    "express": "^4.18.2",
+    "concurrently": "^8.2.2"
+  }
+}
